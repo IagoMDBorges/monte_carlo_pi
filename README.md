@@ -17,9 +17,7 @@ Além da simulação em si, o projeto analisa como o erro da estimativa decai co
 ```
 .
 ├── notebooks_Método_de_Monte_Carlo_para_Pi.ipynb   # Notebook principal com implementação e análise
-└── imagens/
-    ├── grafico_1.png
-    └── grafico_2.png
+└── imagens/   # gráficos gerados  
 ```
 
 ## Resultados
@@ -42,12 +40,6 @@ Erro médio da estimativa de π (sobre 30 repetições) em função do número d
 - NumPy
 - Matplotlib
 
-Instale as dependências com:
-
-```bash
-pip install numpy matplotlib
-```
-
 ## Como executar
 
 Abra o notebook com Jupyter:
@@ -55,7 +47,3 @@ Abra o notebook com Jupyter:
 ```bash
 jupyter notebook notebooks_Método_de_Monte_Carlo_para_Pi.ipynb
 ```
-
-## Autor
-
-Iago
