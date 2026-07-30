@@ -17,13 +17,13 @@ P(dentro) = π / 4
 Logo, para N pontos sorteados e n_in pontos dentro do círculo, o estimador de Monte Carlo para π é
 
 ```
-π̂ = 4 · n_in / N
+π_simulado = 4 · n_in / N
 ```
 
 Por ser uma média de variáveis de Bernoulli i.i.d., o Teorema do Limite Central garante que o erro do estimador decai como
 
 ```
-|π̂ - π| ~ 1/√N
+|π_simulado - π| ~ 1/√N
 ```
 
 previsão testada diretamente neste projeto.
