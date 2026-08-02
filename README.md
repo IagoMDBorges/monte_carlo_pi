@@ -56,11 +56,3 @@ Erro médio da estimativa de π — obtido sobre 30 repetições independentes p
 - NumPy
 - Matplotlib
 
-## Como executar
-
-Abra o notebook com Jupyter:
-
-```bash
-jupyter notebook notebooks_Método_de_Monte_Carlo_para_Pi.ipynb
-```
-
